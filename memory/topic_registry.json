@@ -1,0 +1,260 @@
+{
+  "delivery delay": {
+    "description": "Order delivered late, long wait times, or delivery not happening on time",
+    "examples": [
+      "won't deliver on time",
+      "food is late",
+      "too much delay",
+      "takes more time",
+      "wait for 1hr",
+      "don't come in time",
+      "order not delivered",
+      "orders not delivered properly",
+      "delivery is late",
+      "waiting",
+      "late order",
+      "delayed order",
+      "late delivery",
+      "order not ready",
+      "long wait time",
+      "orders late",
+      "order not picked up",
+      "time on delivery",
+      "order delay",
+      "delayed delivery",
+      "wrong delivery time"
+    ],
+    "created_on": "2024-06-01"
+  },
+  "delivery partner rude": {
+    "description": "Rude, impolite, or unprofessional behavior by delivery personnel",
+    "examples": [
+      "delivery person misbehave"
+    ],
+    "created_on": "2024-06-01"
+  },
+  "wrong or missing item": {
+    "description": "Incorrect, missing, or swapped items in the delivered order",
+    "examples": [
+      "need item",
+      "incorrect order",
+      "wrong item sent",
+      "missing item",
+      "wedges quantity too low",
+      "take wrong order",
+      "orders incorrect"
+    ],
+    "created_on": "2024-06-01"
+  },
+  "payment not working": {
+    "description": "Payment gateway failures or transaction-related issues",
+    "examples": [
+      "money not back",
+      "lost money",
+      "cannot use all dinein cash",
+      "payment doesn't work",
+      "no cash delivery",
+      "not refunding",
+      "refund not given",
+      "payment gateway not working",
+      "refunds a nightmare",
+      "no refund",
+      "refund not received",
+      "have to pay money",
+      "dinein cash expires",
+      "money refund"
+    ],
+    "created_on": "2024-06-01"
+  },
+  "offers and pricing issue": {
+    "description": "Issues related to offers, discounts, pricing policies, or wallet limitations",
+    "examples": [
+      "pending balance",
+      "charge more",
+      "cancellation fee too high",
+      "cashback amount limited",
+      "deduct from account",
+      "delivery charges higher",
+      "charged more money",
+      "prices are higher",
+      "extra charge",
+      "offers decreased",
+      "prices are costly",
+      "misleading offer",
+      "expensive",
+      "dinein cash capped",
+      "fake offers",
+      "swiggy one subscription",
+      "less offer"
+    ],
+    "created_on": "2024-06-01"
+  },
+  "login or app access issue": {
+    "description": "Unable to login, app crashes, or general app access problems",
+    "examples": [],
+    "created_on": "2024-06-01"
+  },
+  "order cancelled": {
+    "description": "Order cancelled automatically or without clear reason",
+    "examples": [
+      "order cancelled",
+      "orders cancelled"
+    ],
+    "created_on": "2024-06-01"
+  },
+  "poor service": {
+    "description": "General dissatisfaction, bad experience, poor support, or lack of accountability",
+    "examples": [
+      "executive don't respond",
+      "worst customer service",
+      "useless service",
+      "poor support",
+      "no customer care",
+      "cannot be trusted",
+      "no proper support",
+      "no response from customer support",
+      "worst customer care",
+      "no responsibility",
+      "poor service",
+      "worst service",
+      "treat customers poorly",
+      "does not assign delivery partner fast",
+      "emails ignored",
+      "call not answered",
+      "no support",
+      "order not received",
+      "pathetic service",
+      "customer support disappointing",
+      "no delivery system",
+      "no proper resolution",
+      "bad service",
+      "no response",
+      "no customer support",
+      "unprofessional service",
+      "support unresponsive",
+      "customer support unhelpful",
+      "no help on complaint"
+    ],
+    "created_on": "2024-06-01"
+  },
+  "issues with app or application": {
+    "description": "Issues with the existing app functionality, bugs, crashes, or performance problems",
+    "examples": [
+      "doesn't work",
+      "app not working",
+      "app crashes",
+      "ui not clean",
+      "app goes blank",
+      "ui not clear",
+      "tracking unreliable",
+      "issue not resolved",
+      "uninstall issue",
+      "stupid app",
+      "balance not updating",
+      "technical problem",
+      "adds in app",
+      "bugs",
+      "app is cheat",
+      "useless app",
+      "ui not neat"
+    ],
+    "created_on": "2024-06-01"
+  },
+  "hungry not importance": {
+    "description": "hungry not importance",
+    "examples": [
+      "hungry not importance"
+    ],
+    "created_on": "2024-06-21"
+  },
+  "bad condition": {
+    "description": "bad condition",
+    "examples": [
+      "so bad",
+      "bad condition",
+      "pathetic",
+      "food is cold"
+    ],
+    "created_on": "2024-06-22"
+  },
+  "cannot cancel order": {
+    "description": "cannot cancel order",
+    "examples": [
+      "not cancelling",
+      "refund promise not kept",
+      "cannot cancel order"
+    ],
+    "created_on": "2024-06-22"
+  },
+  "ai bots": {
+    "description": "ai bots",
+    "examples": [
+      "chatbot not working",
+      "ai bots"
+    ],
+    "created_on": "2024-06-23"
+  },
+  "taking so much time": {
+    "description": "taking so much time",
+    "examples": [
+      "taking so much time",
+      "support team slow",
+      "not on time",
+      "don't come in time",
+      "long call waiting time"
+    ],
+    "created_on": "2024-06-23"
+  },
+  "no option to give 0 stars": {
+    "description": "no option to give 0 stars",
+    "examples": [
+      "no option to give negative stars",
+      "no option to give 0 stars"
+    ],
+    "created_on": "2024-06-24"
+  },
+  "ui not simple": {
+    "description": "ui not simple",
+    "examples": [
+      "ui not simple"
+    ],
+    "created_on": "2024-06-24"
+  },
+  "quantity not mentioned": {
+    "description": "quantity not mentioned",
+    "examples": [
+      "quantity not mentioned"
+    ],
+    "created_on": "2024-06-25"
+  },
+  "can't find delivery partner": {
+    "description": "can't find delivery partner",
+    "examples": [
+      "can't find delivery partner"
+    ],
+    "created_on": "2024-06-26"
+  },
+  "bad experience": {
+    "description": "bad experience",
+    "examples": [
+      "not trust worthy",
+      "bad experience",
+      "product was bad"
+    ],
+    "created_on": "2024-06-27"
+  },
+  "need fast": {
+    "description": "need fast",
+    "examples": [
+      "need fast"
+    ],
+    "created_on": "2024-06-29"
+  },
+  "acting strange": {
+    "description": "acting strange",
+    "examples": [
+      "acting strange"
+    ],
+    "created_on": "2024-06-30"
+  }
+}
